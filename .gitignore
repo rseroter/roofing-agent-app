@@ -7,3 +7,5 @@
 notes.txt
 
 .DS_Store
+
+.env
